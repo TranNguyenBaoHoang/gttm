@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output files and videos
+output_result.avi
+videos/*.mp4
+videos/*.avi
+!videos/video_test.mp4
+
+# Logs
+logs/
+*.log
+*.csv
+
+# YOLOv8 Weights
+yolov8s.pt
+
+# Violations Output
+violations/
+*.jpg
+*.png
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.env
+
+# IDEs
+.vscode/
+.idea/
